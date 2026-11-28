@@ -1,0 +1,39 @@
+# Secrets & local credentials (NEVER commit!)
+config.json
+cookies.txt
+.env
+*.key
+*.pem
+
+# Generated media, clips, uploads & caches
+clips/
+assets/uploads/
+assets/emojis/
+assets/logos/badge_*.png
+facecam_preview.jpg
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.ass
+*.srt
+
+# Local runtime state & logs
+clipped_history.json
+facecam_boxes.json
+last_choices.json
+session_state.json
+liveclip.log
+*.log
+test_webhook_run/
+
+# Python & macOS junk
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+._*
